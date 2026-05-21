@@ -1,0 +1,82 @@
+### YamlMime:ManagedReference
+items:
+- uid: DatabaseLib.IDatabaseFactory
+  commentId: T:DatabaseLib.IDatabaseFactory
+  id: IDatabaseFactory
+  parent: DatabaseLib
+  children:
+  - DatabaseLib.IDatabaseFactory.CreateDatabaseService
+  langs:
+  - csharp
+  - vb
+  name: IDatabaseFactory
+  nameWithType: IDatabaseFactory
+  fullName: DatabaseLib.IDatabaseFactory
+  type: Interface
+  source:
+    id: IDatabaseFactory
+    path: C:\Users\charlie\Desktop\database\DatabaseLib\src\DatabaseLib\Interfaces\IDatabaseFactory.cs
+    startLine: 6
+  assemblies:
+  - DatabaseLib
+  namespace: DatabaseLib
+  summary: >-
+    Creates <xref href="DatabaseLib.IDatabaseService" data-throw-if-not-resolved="false"></xref> instances for a specific backend and connection mode.
+
+    Factories are stateless and may be reused across the application lifetime.
+  example: []
+  syntax:
+    content: public interface IDatabaseFactory
+    content.vb: Public Interface IDatabaseFactory
+  derivedClasses:
+  - DatabaseLib.DuckDbFactory
+  - DatabaseLib.DuckDbOdbcFactory
+  - DatabaseLib.PostgreSqlFactory
+  - DatabaseLib.SqliteFactory
+  - DatabaseLib.SqliteOdbcFactory
+- uid: DatabaseLib.IDatabaseFactory.CreateDatabaseService
+  commentId: M:DatabaseLib.IDatabaseFactory.CreateDatabaseService
+  id: CreateDatabaseService
+  parent: DatabaseLib.IDatabaseFactory
+  langs:
+  - csharp
+  - vb
+  name: CreateDatabaseService()
+  nameWithType: IDatabaseFactory.CreateDatabaseService()
+  fullName: DatabaseLib.IDatabaseFactory.CreateDatabaseService()
+  type: Method
+  source:
+    id: CreateDatabaseService
+    path: C:\Users\charlie\Desktop\database\DatabaseLib\src\DatabaseLib\Interfaces\IDatabaseFactory.cs
+    startLine: 9
+  assemblies:
+  - DatabaseLib
+  namespace: DatabaseLib
+  summary: Creates a new, unconnected database service instance.
+  example: []
+  syntax:
+    content: IDatabaseService CreateDatabaseService()
+    return:
+      type: DatabaseLib.IDatabaseService
+    content.vb: Function CreateDatabaseService() As IDatabaseService
+  overload: DatabaseLib.IDatabaseFactory.CreateDatabaseService*
+references:
+- uid: DatabaseLib.IDatabaseService
+  commentId: T:DatabaseLib.IDatabaseService
+  parent: DatabaseLib
+  href: DatabaseLib.IDatabaseService.html
+  name: IDatabaseService
+  nameWithType: IDatabaseService
+  fullName: DatabaseLib.IDatabaseService
+- uid: DatabaseLib
+  commentId: N:DatabaseLib
+  href: DatabaseLib.html
+  name: DatabaseLib
+  nameWithType: DatabaseLib
+  fullName: DatabaseLib
+- uid: DatabaseLib.IDatabaseFactory.CreateDatabaseService*
+  commentId: Overload:DatabaseLib.IDatabaseFactory.CreateDatabaseService
+  href: DatabaseLib.IDatabaseFactory.html#DatabaseLib_IDatabaseFactory_CreateDatabaseService
+  name: CreateDatabaseService
+  nameWithType: IDatabaseFactory.CreateDatabaseService
+  fullName: DatabaseLib.IDatabaseFactory.CreateDatabaseService

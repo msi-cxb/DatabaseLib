@@ -1,0 +1,482 @@
+### YamlMime:ManagedReference
+items:
+- uid: DatabaseExample.Examples.PostgreSqlExample
+  commentId: T:DatabaseExample.Examples.PostgreSqlExample
+  id: PostgreSqlExample
+  parent: DatabaseExample.Examples
+  children:
+  - DatabaseExample.Examples.PostgreSqlExample.#ctor(Microsoft.Extensions.Logging.ILoggerFactory)
+  - DatabaseExample.Examples.PostgreSqlExample.RunAsync(System.String)
+  langs:
+  - csharp
+  - vb
+  name: PostgreSqlExample
+  nameWithType: PostgreSqlExample
+  fullName: DatabaseExample.Examples.PostgreSqlExample
+  type: Class
+  source:
+    id: PostgreSqlExample
+    path: C:\Users\charlie\Desktop\database\DatabaseExample\Examples\PostgreSqlExample.cs
+    startLine: 6
+  assemblies:
+  - DatabaseExample
+  namespace: DatabaseExample.Examples
+  summary: Demonstrates DatabaseLib's PostgreSQL backend.
+  example: []
+  syntax:
+    content: public class PostgreSqlExample
+    content.vb: Public Class PostgreSqlExample
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: DatabaseExample.Examples.PostgreSqlExample.#ctor(Microsoft.Extensions.Logging.ILoggerFactory)
+  commentId: M:DatabaseExample.Examples.PostgreSqlExample.#ctor(Microsoft.Extensions.Logging.ILoggerFactory)
+  id: '#ctor(Microsoft.Extensions.Logging.ILoggerFactory)'
+  parent: DatabaseExample.Examples.PostgreSqlExample
+  langs:
+  - csharp
+  - vb
+  name: PostgreSqlExample(ILoggerFactory?)
+  nameWithType: PostgreSqlExample.PostgreSqlExample(ILoggerFactory?)
+  fullName: DatabaseExample.Examples.PostgreSqlExample.PostgreSqlExample(Microsoft.Extensions.Logging.ILoggerFactory?)
+  type: Constructor
+  source:
+    id: .ctor
+    path: C:\Users\charlie\Desktop\database\DatabaseExample\Examples\PostgreSqlExample.cs
+    startLine: 11
+  assemblies:
+  - DatabaseExample
+  namespace: DatabaseExample.Examples
+  example: []
+  syntax:
+    content: public PostgreSqlExample(ILoggerFactory? loggerFactory = null)
+    parameters:
+    - id: loggerFactory
+      type: Microsoft.Extensions.Logging.ILoggerFactory
+      description: Optional logger factory. Pass <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> (default) to disable logging.
+    content.vb: Public Sub New(loggerFactory As ILoggerFactory = Nothing)
+  overload: DatabaseExample.Examples.PostgreSqlExample.#ctor*
+  nameWithType.vb: PostgreSqlExample.New(ILoggerFactory)
+  fullName.vb: DatabaseExample.Examples.PostgreSqlExample.New(Microsoft.Extensions.Logging.ILoggerFactory)
+  name.vb: New(ILoggerFactory)
+- uid: DatabaseExample.Examples.PostgreSqlExample.RunAsync(System.String)
+  commentId: M:DatabaseExample.Examples.PostgreSqlExample.RunAsync(System.String)
+  id: RunAsync(System.String)
+  parent: DatabaseExample.Examples.PostgreSqlExample
+  langs:
+  - csharp
+  - vb
+  name: RunAsync(string?)
+  nameWithType: PostgreSqlExample.RunAsync(string?)
+  fullName: DatabaseExample.Examples.PostgreSqlExample.RunAsync(string?)
+  type: Method
+  source:
+    id: RunAsync
+    path: C:\Users\charlie\Desktop\database\DatabaseExample\Examples\PostgreSqlExample.cs
+    startLine: 22
+  assemblies:
+  - DatabaseExample
+  namespace: DatabaseExample.Examples
+  summary: >-
+    Connects to PostgreSQL. If <code class="paramref">connectionString</code> is <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a>,
+
+    reads the <code>POSTGRES_CONN_STR</code> environment variable, falling back to a localhost default.
+
+    Connection failures are reported to the console without throwing.
+  example: []
+  syntax:
+    content: public Task RunAsync(string? connectionString = null)
+    parameters:
+    - id: connectionString
+      type: System.String
+      description: PostgreSQL connection string, or null to use the environment variable.
+    return:
+      type: System.Threading.Tasks.Task
+    content.vb: Public Function RunAsync(connectionString As String = Nothing) As Task
+  overload: DatabaseExample.Examples.PostgreSqlExample.RunAsync*
+  nameWithType.vb: PostgreSqlExample.RunAsync(String)
+  fullName.vb: DatabaseExample.Examples.PostgreSqlExample.RunAsync(String)
+  name.vb: RunAsync(String)
+references:
+- uid: DatabaseExample.Examples
+  commentId: N:DatabaseExample.Examples
+  href: DatabaseExample.html
+  name: DatabaseExample.Examples
+  nameWithType: DatabaseExample.Examples
+  fullName: DatabaseExample.Examples
+  spec.csharp:
+  - uid: DatabaseExample
+    name: DatabaseExample
+    href: DatabaseExample.html
+  - name: .
+  - uid: DatabaseExample.Examples
+    name: Examples
+    href: DatabaseExample.Examples.html
+  spec.vb:
+  - uid: DatabaseExample
+    name: DatabaseExample
+    href: DatabaseExample.html
+  - name: .
+  - uid: DatabaseExample.Examples
+    name: Examples
+    href: DatabaseExample.Examples.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: DatabaseExample.Examples.PostgreSqlExample.#ctor*
+  commentId: Overload:DatabaseExample.Examples.PostgreSqlExample.#ctor
+  href: DatabaseExample.Examples.PostgreSqlExample.html#DatabaseExample_Examples_PostgreSqlExample__ctor_Microsoft_Extensions_Logging_ILoggerFactory_
+  name: PostgreSqlExample
+  nameWithType: PostgreSqlExample.PostgreSqlExample
+  fullName: DatabaseExample.Examples.PostgreSqlExample.PostgreSqlExample
+  nameWithType.vb: PostgreSqlExample.New
+  fullName.vb: DatabaseExample.Examples.PostgreSqlExample.New
+  name.vb: New
+- uid: Microsoft.Extensions.Logging.ILoggerFactory
+  commentId: T:Microsoft.Extensions.Logging.ILoggerFactory
+  parent: Microsoft.Extensions.Logging
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.logging.iloggerfactory
+  name: ILoggerFactory
+  nameWithType: ILoggerFactory
+  fullName: Microsoft.Extensions.Logging.ILoggerFactory
+- uid: Microsoft.Extensions.Logging
+  commentId: N:Microsoft.Extensions.Logging
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft
+  name: Microsoft.Extensions.Logging
+  nameWithType: Microsoft.Extensions.Logging
+  fullName: Microsoft.Extensions.Logging
+  spec.csharp:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Extensions
+    name: Extensions
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions
+  - name: .
+  - uid: Microsoft.Extensions.Logging
+    name: Logging
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.logging
+  spec.vb:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Extensions
+    name: Extensions
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions
+  - name: .
+  - uid: Microsoft.Extensions.Logging
+    name: Logging
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.logging
+- uid: DatabaseExample.Examples.PostgreSqlExample.RunAsync*
+  commentId: Overload:DatabaseExample.Examples.PostgreSqlExample.RunAsync
+  href: DatabaseExample.Examples.PostgreSqlExample.html#DatabaseExample_Examples_PostgreSqlExample_RunAsync_System_String_
+  name: RunAsync
+  nameWithType: PostgreSqlExample.RunAsync
+  fullName: DatabaseExample.Examples.PostgreSqlExample.RunAsync
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Threading.Tasks.Task
+  commentId: T:System.Threading.Tasks.Task
+  parent: System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task
+  name: Task
+  nameWithType: Task
+  fullName: System.Threading.Tasks.Task
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks

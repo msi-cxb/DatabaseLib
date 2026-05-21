@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RunSettings>
+  <RunConfiguration>
+    <EnvironmentVariables>
+      <!-- Copy this file to test.runsettings and fill in your PostgreSQL credentials.
+           test.runsettings is gitignored — your credentials will not be committed. -->
+      <POSTGRES_CONN_STR>Host=YOUR_HOST;Port=5432;Database=YOUR_DB;Username=YOUR_USER;Password=YOUR_PASSWORD;</POSTGRES_CONN_STR>
+    </EnvironmentVariables>
+  </RunConfiguration>
+</RunSettings>

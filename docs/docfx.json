@@ -1,0 +1,34 @@
+{
+  "metadata": [
+    {
+      "src": [
+        {
+          "files": [ "src/**/*.csproj" ],
+          "src": "../DatabaseLib"
+        },
+        {
+          "files": [ "*.csproj" ],
+          "src": "../DatabaseExample"
+        }
+      ],
+      "dest": "api",
+      "allowCompilationErrors": false
+    }
+  ],
+  "build": {
+    "content": [
+      {
+        "files": [ "api/**.yml", "api/index.md" ]
+      },
+      {
+        "files": [ "*.md", "toc.yml" ]
+      }
+    ],
+    "output": "_site",
+    "globalMetadata": {
+      "_appTitle": "DatabaseLib",
+      "_appFooter": "DatabaseLib Documentation",
+      "_enableSearch": true
+    }
+  }
+}

@@ -1,0 +1,58 @@
+### YamlMime:ManagedReference
+items:
+- uid: DatabaseExample.Examples
+  commentId: N:DatabaseExample.Examples
+  id: DatabaseExample.Examples
+  children:
+  - DatabaseExample.Examples.BackendExample
+  - DatabaseExample.Examples.DuckDbExample
+  - DatabaseExample.Examples.DuckDbOdbcExample
+  - DatabaseExample.Examples.PostgreSqlExample
+  - DatabaseExample.Examples.SqliteExample
+  - DatabaseExample.Examples.SqliteOdbcExample
+  langs:
+  - csharp
+  - vb
+  name: DatabaseExample.Examples
+  nameWithType: DatabaseExample.Examples
+  fullName: DatabaseExample.Examples
+  type: Namespace
+  assemblies:
+  - DatabaseExample
+references:
+- uid: DatabaseExample.Examples.BackendExample
+  commentId: T:DatabaseExample.Examples.BackendExample
+  href: DatabaseExample.Examples.BackendExample.html
+  name: BackendExample
+  nameWithType: BackendExample
+  fullName: DatabaseExample.Examples.BackendExample
+- uid: DatabaseExample.Examples.DuckDbExample
+  commentId: T:DatabaseExample.Examples.DuckDbExample
+  href: DatabaseExample.Examples.DuckDbExample.html
+  name: DuckDbExample
+  nameWithType: DuckDbExample
+  fullName: DatabaseExample.Examples.DuckDbExample
+- uid: DatabaseExample.Examples.DuckDbOdbcExample
+  commentId: T:DatabaseExample.Examples.DuckDbOdbcExample
+  href: DatabaseExample.Examples.DuckDbOdbcExample.html
+  name: DuckDbOdbcExample
+  nameWithType: DuckDbOdbcExample
+  fullName: DatabaseExample.Examples.DuckDbOdbcExample
+- uid: DatabaseExample.Examples.PostgreSqlExample
+  commentId: T:DatabaseExample.Examples.PostgreSqlExample
+  href: DatabaseExample.Examples.PostgreSqlExample.html
+  name: PostgreSqlExample
+  nameWithType: PostgreSqlExample
+  fullName: DatabaseExample.Examples.PostgreSqlExample
+- uid: DatabaseExample.Examples.SqliteExample
+  commentId: T:DatabaseExample.Examples.SqliteExample
+  href: DatabaseExample.Examples.SqliteExample.html
+  name: SqliteExample
+  nameWithType: SqliteExample
+  fullName: DatabaseExample.Examples.SqliteExample
+- uid: DatabaseExample.Examples.SqliteOdbcExample
+  commentId: T:DatabaseExample.Examples.SqliteOdbcExample
+  href: DatabaseExample.Examples.SqliteOdbcExample.html
+  name: SqliteOdbcExample
+  nameWithType: SqliteOdbcExample
+  fullName: DatabaseExample.Examples.SqliteOdbcExample

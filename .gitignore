@@ -1,0 +1,45 @@
+# C#/.NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+packages/
+*.nupkg
+*.snupkg
+
+# Test results
+TestResults/
+coverage/
+*.trx
+*.coverage
+
+# Universal
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.*
+*.log
+
+# Test settings (may contain credentials)
+*.runsettings
+
+# Local tooling config
+.claude/
+.specify/init-options.json
+
+# Example/benchmark project runtime output
+data/
+logs/
+reports/
+
+# DocFX generated site
+docs/_site/

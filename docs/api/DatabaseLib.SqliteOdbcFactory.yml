@@ -1,0 +1,428 @@
+### YamlMime:ManagedReference
+items:
+- uid: DatabaseLib.SqliteOdbcFactory
+  commentId: T:DatabaseLib.SqliteOdbcFactory
+  id: SqliteOdbcFactory
+  parent: DatabaseLib
+  children:
+  - DatabaseLib.SqliteOdbcFactory.#ctor(Microsoft.Extensions.Logging.ILoggerFactory)
+  - DatabaseLib.SqliteOdbcFactory.CreateDatabaseService
+  langs:
+  - csharp
+  - vb
+  name: SqliteOdbcFactory
+  nameWithType: SqliteOdbcFactory
+  fullName: DatabaseLib.SqliteOdbcFactory
+  type: Class
+  source:
+    id: SqliteOdbcFactory
+    path: C:\Users\charlie\Desktop\database\DatabaseLib\src\DatabaseLib\Factories\SqliteOdbcFactory.cs
+    startLine: 10
+  assemblies:
+  - DatabaseLib
+  namespace: DatabaseLib
+  summary: >-
+    Creates <xref href="DatabaseLib.SqliteOdbcService" data-throw-if-not-resolved="false"></xref> instances for SQLite3 via ODBC.
+
+    Requires the "SQLite3 ODBC Driver" to be installed on the host machine.
+
+    Stateless — safe to reuse across the application lifetime.
+  example: []
+  syntax:
+    content: 'public sealed class SqliteOdbcFactory : IDatabaseFactory'
+    content.vb: Public NotInheritable Class SqliteOdbcFactory Implements IDatabaseFactory
+  inheritance:
+  - System.Object
+  implements:
+  - DatabaseLib.IDatabaseFactory
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: DatabaseLib.SqliteOdbcFactory.#ctor(Microsoft.Extensions.Logging.ILoggerFactory)
+  commentId: M:DatabaseLib.SqliteOdbcFactory.#ctor(Microsoft.Extensions.Logging.ILoggerFactory)
+  id: '#ctor(Microsoft.Extensions.Logging.ILoggerFactory)'
+  parent: DatabaseLib.SqliteOdbcFactory
+  langs:
+  - csharp
+  - vb
+  name: SqliteOdbcFactory(ILoggerFactory?)
+  nameWithType: SqliteOdbcFactory.SqliteOdbcFactory(ILoggerFactory?)
+  fullName: DatabaseLib.SqliteOdbcFactory.SqliteOdbcFactory(Microsoft.Extensions.Logging.ILoggerFactory?)
+  type: Constructor
+  source:
+    id: .ctor
+    path: C:\Users\charlie\Desktop\database\DatabaseLib\src\DatabaseLib\Factories\SqliteOdbcFactory.cs
+    startLine: 20
+  assemblies:
+  - DatabaseLib
+  namespace: DatabaseLib
+  summary: Initializes a new <xref href="DatabaseLib.SqliteOdbcFactory" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: public SqliteOdbcFactory(ILoggerFactory? loggerFactory = null)
+    parameters:
+    - id: loggerFactory
+      type: Microsoft.Extensions.Logging.ILoggerFactory
+      description: Optional logger factory. Pass <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> (default) to disable logging.
+    content.vb: Public Sub New(loggerFactory As ILoggerFactory = Nothing)
+  overload: DatabaseLib.SqliteOdbcFactory.#ctor*
+  nameWithType.vb: SqliteOdbcFactory.New(ILoggerFactory)
+  fullName.vb: DatabaseLib.SqliteOdbcFactory.New(Microsoft.Extensions.Logging.ILoggerFactory)
+  name.vb: New(ILoggerFactory)
+- uid: DatabaseLib.SqliteOdbcFactory.CreateDatabaseService
+  commentId: M:DatabaseLib.SqliteOdbcFactory.CreateDatabaseService
+  id: CreateDatabaseService
+  parent: DatabaseLib.SqliteOdbcFactory
+  langs:
+  - csharp
+  - vb
+  name: CreateDatabaseService()
+  nameWithType: SqliteOdbcFactory.CreateDatabaseService()
+  fullName: DatabaseLib.SqliteOdbcFactory.CreateDatabaseService()
+  type: Method
+  source:
+    id: CreateDatabaseService
+    path: C:\Users\charlie\Desktop\database\DatabaseLib\src\DatabaseLib\Factories\SqliteOdbcFactory.cs
+    startLine: 26
+  assemblies:
+  - DatabaseLib
+  namespace: DatabaseLib
+  summary: Creates a new, unconnected database service instance.
+  example: []
+  syntax:
+    content: public IDatabaseService CreateDatabaseService()
+    return:
+      type: DatabaseLib.IDatabaseService
+    content.vb: Public Function CreateDatabaseService() As IDatabaseService
+  overload: DatabaseLib.SqliteOdbcFactory.CreateDatabaseService*
+  implements:
+  - DatabaseLib.IDatabaseFactory.CreateDatabaseService
+references:
+- uid: DatabaseLib.SqliteOdbcService
+  commentId: T:DatabaseLib.SqliteOdbcService
+  href: DatabaseLib.SqliteOdbcService.html
+  name: SqliteOdbcService
+  nameWithType: SqliteOdbcService
+  fullName: DatabaseLib.SqliteOdbcService
+- uid: DatabaseLib
+  commentId: N:DatabaseLib
+  href: DatabaseLib.html
+  name: DatabaseLib
+  nameWithType: DatabaseLib
+  fullName: DatabaseLib
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: DatabaseLib.IDatabaseFactory
+  commentId: T:DatabaseLib.IDatabaseFactory
+  parent: DatabaseLib
+  href: DatabaseLib.IDatabaseFactory.html
+  name: IDatabaseFactory
+  nameWithType: IDatabaseFactory
+  fullName: DatabaseLib.IDatabaseFactory
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: DatabaseLib.SqliteOdbcFactory
+  commentId: T:DatabaseLib.SqliteOdbcFactory
+  href: DatabaseLib.SqliteOdbcFactory.html
+  name: SqliteOdbcFactory
+  nameWithType: SqliteOdbcFactory
+  fullName: DatabaseLib.SqliteOdbcFactory
+- uid: DatabaseLib.SqliteOdbcFactory.#ctor*
+  commentId: Overload:DatabaseLib.SqliteOdbcFactory.#ctor
+  href: DatabaseLib.SqliteOdbcFactory.html#DatabaseLib_SqliteOdbcFactory__ctor_Microsoft_Extensions_Logging_ILoggerFactory_
+  name: SqliteOdbcFactory
+  nameWithType: SqliteOdbcFactory.SqliteOdbcFactory
+  fullName: DatabaseLib.SqliteOdbcFactory.SqliteOdbcFactory
+  nameWithType.vb: SqliteOdbcFactory.New
+  fullName.vb: DatabaseLib.SqliteOdbcFactory.New
+  name.vb: New
+- uid: Microsoft.Extensions.Logging.ILoggerFactory
+  commentId: T:Microsoft.Extensions.Logging.ILoggerFactory
+  parent: Microsoft.Extensions.Logging
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.logging.iloggerfactory
+  name: ILoggerFactory
+  nameWithType: ILoggerFactory
+  fullName: Microsoft.Extensions.Logging.ILoggerFactory
+- uid: Microsoft.Extensions.Logging
+  commentId: N:Microsoft.Extensions.Logging
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/microsoft
+  name: Microsoft.Extensions.Logging
+  nameWithType: Microsoft.Extensions.Logging
+  fullName: Microsoft.Extensions.Logging
+  spec.csharp:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Extensions
+    name: Extensions
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions
+  - name: .
+  - uid: Microsoft.Extensions.Logging
+    name: Logging
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.logging
+  spec.vb:
+  - uid: Microsoft
+    name: Microsoft
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft
+  - name: .
+  - uid: Microsoft.Extensions
+    name: Extensions
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions
+  - name: .
+  - uid: Microsoft.Extensions.Logging
+    name: Logging
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.extensions.logging
+- uid: DatabaseLib.SqliteOdbcFactory.CreateDatabaseService*
+  commentId: Overload:DatabaseLib.SqliteOdbcFactory.CreateDatabaseService
+  href: DatabaseLib.SqliteOdbcFactory.html#DatabaseLib_SqliteOdbcFactory_CreateDatabaseService
+  name: CreateDatabaseService
+  nameWithType: SqliteOdbcFactory.CreateDatabaseService
+  fullName: DatabaseLib.SqliteOdbcFactory.CreateDatabaseService
+- uid: DatabaseLib.IDatabaseFactory.CreateDatabaseService
+  commentId: M:DatabaseLib.IDatabaseFactory.CreateDatabaseService
+  parent: DatabaseLib.IDatabaseFactory
+  href: DatabaseLib.IDatabaseFactory.html#DatabaseLib_IDatabaseFactory_CreateDatabaseService
+  name: CreateDatabaseService()
+  nameWithType: IDatabaseFactory.CreateDatabaseService()
+  fullName: DatabaseLib.IDatabaseFactory.CreateDatabaseService()
+  spec.csharp:
+  - uid: DatabaseLib.IDatabaseFactory.CreateDatabaseService
+    name: CreateDatabaseService
+    href: DatabaseLib.IDatabaseFactory.html#DatabaseLib_IDatabaseFactory_CreateDatabaseService
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: DatabaseLib.IDatabaseFactory.CreateDatabaseService
+    name: CreateDatabaseService
+    href: DatabaseLib.IDatabaseFactory.html#DatabaseLib_IDatabaseFactory_CreateDatabaseService
+  - name: (
+  - name: )
+- uid: DatabaseLib.IDatabaseService
+  commentId: T:DatabaseLib.IDatabaseService
+  parent: DatabaseLib
+  href: DatabaseLib.IDatabaseService.html
+  name: IDatabaseService
+  nameWithType: IDatabaseService
+  fullName: DatabaseLib.IDatabaseService

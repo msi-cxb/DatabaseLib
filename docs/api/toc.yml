@@ -1,0 +1,80 @@
+### YamlMime:TableOfContent
+items:
+- uid: DatabaseExample.Examples
+  name: DatabaseExample.Examples
+  type: Namespace
+  items:
+  - uid: DatabaseExample.Examples.BackendExample
+    name: BackendExample
+    type: Class
+  - uid: DatabaseExample.Examples.DuckDbExample
+    name: DuckDbExample
+    type: Class
+  - uid: DatabaseExample.Examples.DuckDbOdbcExample
+    name: DuckDbOdbcExample
+    type: Class
+  - uid: DatabaseExample.Examples.PostgreSqlExample
+    name: PostgreSqlExample
+    type: Class
+  - uid: DatabaseExample.Examples.SqliteExample
+    name: SqliteExample
+    type: Class
+  - uid: DatabaseExample.Examples.SqliteOdbcExample
+    name: SqliteOdbcExample
+    type: Class
+- uid: DatabaseLib
+  name: DatabaseLib
+  type: Namespace
+  items:
+  - uid: DatabaseLib.DatabaseConnectionException
+    name: DatabaseConnectionException
+    type: Class
+  - uid: DatabaseLib.DatabaseLibException
+    name: DatabaseLibException
+    type: Class
+  - uid: DatabaseLib.DatabaseManager
+    name: DatabaseManager
+    type: Class
+  - uid: DatabaseLib.DatabaseQueryException
+    name: DatabaseQueryException
+    type: Class
+  - uid: DatabaseLib.DatabaseWriteException
+    name: DatabaseWriteException
+    type: Class
+  - uid: DatabaseLib.DuckDbFactory
+    name: DuckDbFactory
+    type: Class
+  - uid: DatabaseLib.DuckDbOdbcFactory
+    name: DuckDbOdbcFactory
+    type: Class
+  - uid: DatabaseLib.DuckDbOdbcService
+    name: DuckDbOdbcService
+    type: Class
+  - uid: DatabaseLib.DuckDbService
+    name: DuckDbService
+    type: Class
+  - uid: DatabaseLib.IDatabaseFactory
+    name: IDatabaseFactory
+    type: Interface
+  - uid: DatabaseLib.IDatabaseService
+    name: IDatabaseService
+    type: Interface
+  - uid: DatabaseLib.PostgreSqlFactory
+    name: PostgreSqlFactory
+    type: Class
+  - uid: DatabaseLib.PostgreSqlService
+    name: PostgreSqlService
+    type: Class
+  - uid: DatabaseLib.SqliteFactory
+    name: SqliteFactory
+    type: Class
+  - uid: DatabaseLib.SqliteOdbcFactory
+    name: SqliteOdbcFactory
+    type: Class
+  - uid: DatabaseLib.SqliteOdbcService
+    name: SqliteOdbcService
+    type: Class
+  - uid: DatabaseLib.SqliteService
+    name: SqliteService
+    type: Class
+memberLayout: SamePage
